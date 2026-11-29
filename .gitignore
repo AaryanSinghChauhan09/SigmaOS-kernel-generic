@@ -1,0 +1,27 @@
+# Build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
+System.map
+vmlinux
+vmlinux.o
+arch/*/boot/bzImage
+arch/*/boot/vmlinux.bin
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SigmaOS
+*.sigmaos
+.sigmaos-cache/

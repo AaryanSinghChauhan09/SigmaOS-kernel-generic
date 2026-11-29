@@ -1,0 +1,6 @@
+# ---
+kind = "kernel"
+format = "auto"
+version = "6.6.7"
+name = "sigmaos-kernel-generic"
+# ---

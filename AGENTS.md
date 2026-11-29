@@ -1,0 +1,26 @@
+# AGENTS — SigmaOS-kernel-generic
+
+Generic Linux kernel configuration for SigmaOS.
+
+Automated agents working on this component must:
+- Maintain kernel config compatibility with Linux 6.6.x.
+- Keep all documentation SigmaOS-native (no foreign distro references in code comments).
+- Follow kernel development best practices.
+- Keep `COMPONENT.toml`, `README.md` (`## See Also`), and `tools-sigmaos.sh` up to date.
+
+## Build & Test
+
+```sh
+# Build kernel
+make defconfig
+./scripts/config --enable CONFIG_VIRTIO --enable CONFIG_BTRFS_FS
+make -j$(nproc)
+make modules_install install
+```
+
+## Rules
+
+- GPL-2.0 license for kernel code.
+- No hardcoded secrets.
+- Secure defaults (hardening enabled).
+- Component manifest: `COMPONENT.toml`.
