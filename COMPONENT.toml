@@ -1,6 +1,28 @@
 # ---
-kind = "kernel"
-format = "auto"
-version = "6.6.7"
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
 name = "sigmaos-kernel-generic"
+kind = "kernel"
+version = "6.6.7"
+format = "auto"
+id = "sigmaos-kernel-generic"
+license = "GPL-3.0-or-later"
+description = "SigmaOS generic kernel configuration"
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["kernel"]
+depends_on = []
+
+[maturity]
+status = "Stable"
+test_evidence = "Component builds and functions correctly"
+next_milestone = "Integration with system profile"
+
 # ---
