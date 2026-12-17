@@ -24,3 +24,7 @@ make modules_install install
 - No hardcoded secrets.
 - Secure defaults (hardening enabled).
 - Component manifest: `COMPONENT.toml`.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-kernel-generic-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
