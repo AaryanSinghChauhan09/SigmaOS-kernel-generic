@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-generic-maintenance
-description: Maintain SigmaOS-kernel-generic (sigmaos): SigmaOS generic kernel configuration
+description: "Maintain SigmaOS-kernel-generic (sigmaos): SigmaOS generic kernel configuration"
 ---
 
 # SigmaOS-kernel-generic Maintenance & Parity Skill
