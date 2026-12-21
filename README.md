@@ -1,45 +1,35 @@
 # SigmaOS-kernel-generic
 
-Generic Linux kernel configuration for SigmaOS.
+**Scaffold component** — a placeholder kernel-variant slot for
+generic Unix-compatible systems. The binary exposes a trivial `State`
+machine (`start`/`stop`, `running` flag) plus a version print; it
+does **not** build or boot a kernel.
 
-## Purpose
+The real kernel work lives in
+[SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel)
+(build) and
+[SigmaOS-kernel-image](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-image)
+(image assembly). This repo exists so distro-compat profiles can hang
+off a named variant without touching the core kernel repos.
 
-Provides a baseline kernel configuration that works across most x86_64 hardware. This is the fallback kernel variant when distro-specific kernels are not available.
+## Library
 
-## Features
+- `State { running }` — `new()`, `start()`, `stop()` (errors on
+  double-start / stop-when-stopped)
 
-- **Generic x86_64 support** — Works on most modern hardware
-- **Essential drivers** — Storage, network, USB, graphics
-- **Security hardening** — AppArmor, SELinux-compatible, secure defaults
-- **Performance tuning** — Scheduler optimizations, I/O schedulers
+## Build & Test
 
-## Configuration
-
-The kernel configuration is based on the generic Linux kernel with SigmaOS-specific patches:
-
-- `CONFIG_SLAB_FREELIST_HARDENED=y` — Slab freelist hardening
-- `CONFIG_SLAB_FREELIST_RANDOM=y` — Randomize slab freelist
-- `CONFIG_HARDENED_USERCOPY=y` — Usercopy hardening
-- `CONFIG_FORTIFY_SOURCE=y` — Buffer overflow protection
-- `CONFIG_STACKPROTECTOR=y` — Stack protector
-- `CONFIG_VIRTIO=y` — VirtIO drivers for virtualized environments
-- `CONFIG_BTRFS_FS=y` — Btrfs filesystem support
-- `CONFIG_OVERLAY_FS=y` — Overlay filesystem for containers
-
-## Usage
-
-This kernel variant is automatically selected when no distro-specific kernel is chosen during installation.
-
-```bash
-# Build the kernel
-make defconfig
-./scripts/config --enable CONFIG_VIRTIO --enable CONFIG_BTRFS_FS
-make -j$(nproc)
-make modules_install install
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
 ```
+
+Part of the SigmaOS multi-repository component ecosystem.
 
 ## See Also
 
-- [SigmaOS-kernel-arch](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-arch) — Arch-optimized kernel
-- [SigmaOS-kernel-debian](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-debian) — Debian-optimized kernel
-- [SigmaOS-sigma-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-kernel) — SigmaOS native kernel
+- [SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) — kernel build
+- [SigmaOS-system-profile](https://github.com/AaryanSinghChauhan09/SigmaOS-system-profile) — system profiles
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
