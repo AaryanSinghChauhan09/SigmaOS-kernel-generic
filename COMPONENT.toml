@@ -8,6 +8,7 @@ kind = "kernel"
 version = "6.6.7"
 format = "auto"
 id = "sigmaos-kernel-generic"
+language = "rust"
 license = "GPL-3.0-or-later"
 description = "SigmaOS generic kernel configuration"
 
