@@ -1,6 +1,6 @@
 # SigmaOS-kernel-generic Component Wiki
 
-SigmaOS generic kernel configuration
+Generic kernel configuration
 
 ## Overview
 

@@ -10,7 +10,7 @@ format = "auto"
 id = "sigmaos-kernel-generic"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS generic kernel configuration"
+description = "Generic kernel configuration"
 
 [component.metadata]
 category = "sigmaos"
