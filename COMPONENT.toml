@@ -10,7 +10,7 @@ format = "auto"
 id = "sigmaos-kernel-generic"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "Generic kernel configuration"
+description = "Generic Linux kernel .config/Kconfig fragment tool: parse, merge, render, diff"
 
 [component.metadata]
 category = "sigmaos"
@@ -18,12 +18,12 @@ branch = "main"
 docs = "github-wiki"
 
 [contract]
-provides = ["kernel"]
+provides = ["kernel", "kernel-config", "kconfig-fragment", "defconfig-tool"]
 depends_on = []
 
 [maturity]
-status = "Stable"
-test_evidence = "Component builds and functions correctly"
-next_milestone = "Integration with system profile"
+status = "Beta"
+test_evidence = "7 tests green; CLI e2e verified (parse/render/merge/diff/get/demo)"
+next_milestone = "Kconfig dependency resolution, olddefconfig semantics, savedefconfig stripping"
 
 # ---

@@ -4,9 +4,14 @@ version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-generic"
-description = "Generic kernel configuration"
+description = "Generic Linux kernel .config/Kconfig fragment tool: parse, merge, render, diff"
+[lib]
+name = "sigmaos_kernel_generic_lib"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
 [[bin]]
 name = "sigmaos-kernel-generic"
 path = "src/main.rs"
 [dependencies]
-serde = { version = "1.0", features = ["derive"] }
+thiserror = "1.0"
