@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-kernel-generic` code, tests, manifest
 |-------|-------|
 | **Name** | `SigmaOS-kernel-generic` |
 | **Kebab** | `kernel-generic` |
-| **Description** | Generic kernel configuration |
+| **Description** | SigmaOS generic kernel configuration |
 | **Version** | 6.6.7 |
 | **Kind** | kernel |
 | **Category** | kernel |

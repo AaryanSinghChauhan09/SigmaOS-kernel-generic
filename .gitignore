@@ -26,3 +26,4 @@ Thumbs.db
 *.sigmaos
 .sigmaos-cache/
 target/
+/dist
