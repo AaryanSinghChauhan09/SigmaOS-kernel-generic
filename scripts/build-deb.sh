@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Generic Linux kernel .config/Kconfig fragment tool: parse, merge, render, diff
- Generic Linux kernel .config/Kconfig fragment tool: parse, merge, render, diff
+ SigmaOS component: Generic Linux kernel .config/Kconfig fragment tool: parse, merge, render, diff
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
