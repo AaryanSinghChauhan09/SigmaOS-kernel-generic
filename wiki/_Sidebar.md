@@ -1,6 +1,7 @@
 ## SigmaOS-kernel-generic
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-kernel-generic — Development Plan
 - [kernel-generic_Wiki](kernel-generic_Wiki.md) — SigmaOS-kernel-generic Component Wiki
 
 ## Fleet
